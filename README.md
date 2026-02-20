@@ -21,3 +21,9 @@ SQLite queries in the notebook compute conversion rates by segment (month/job/co
 
 ## Recommendation
 Prioritize `poutcome=success` leads, prefer cellular contact when possible, and cap retries at ~3 contacts for most clients.
+
+
+<img width="979" height="393" alt="image" src="https://github.com/user-attachments/assets/e2b2556a-d002-46a2-b503-31938359a79c" />
+
+
+<img width="305" height="134" alt="image" src="https://github.com/user-attachments/assets/480acbc6-ab32-4fee-9010-919ad8e5b5c2" />
